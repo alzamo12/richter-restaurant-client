@@ -47,62 +47,7 @@ const ManageItems = () => {
                 heading="manage all items"
                 subHeading="Hurry Up"
             ></SectionTitle>
-            {/* <div className="overflow-x-auto">
-                <table className="table">
-                    <thead>
-                        <tr>
-                            <th>
-                                <label>
-                                    <input type="checkbox" className="checkbox" />
-                                </label>
-                            </th>
-                            <th>Item Image</th>
-                            <th>Item Name</th>
-                            <th>Price</th>
-                            <th>Update</th>
-                            <th>Delete</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        {
-                            menu.map((item, index) => <tr key={item._id}>
-                                <th>
-                                    {index + 1}
-                                </th>
-                                <td>
-                                    <div className="flex items-center gap-3">
-                                        <div className="avatar">
-                                            <div className="mask mask-squircle h-12 w-12">
-                                                <img
-                                                    src={item.image}
-                                                    alt="Avatar Tailwind CSS Component" />
-                                            </div>
-                                        </div>
-                                    </div>
-                                </td>
-                                <td>
-                                    {item.name}
-                                </td>
-                                <td>${item.price}</td>
-                                <td>
-                                    <Link to={`/dashboard/update/${item._id}`}>
-                                        <button>
-                                            <FaEdit></FaEdit>
-                                        </button>
-                                    </Link>
-                                </td>
-                                <td>
-                                    <button
-                                        onClick={() => handleDeleteItem(item)}
-                                        className="btn  bg-red-600 text-white border-none">
-                                        <FaTrashAlt></FaTrashAlt>
-                                    </button>
-                                </td>
-                            </tr>)
-                        }
-                    </tbody>
-                </table>
-            </div> */}
+            
             <div className="overflow-x-auto bg-white md:px-20 max-h-[70vh] lg:h-[650px] md:mx-32 mt-10">
                 <table className="table rounded-3xl">
                     {/* head */}

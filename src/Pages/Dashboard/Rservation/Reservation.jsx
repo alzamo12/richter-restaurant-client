@@ -29,10 +29,11 @@ const Reservation = () => {
             phone: data.phone,
             name: data.name,
             email: data.email,
-            paymentType: 'reservation'
+            orderType: 'reservation',
+            totalPrice: 10
         }
         // console.log(reservationInfo)
-        navigate('/dashboard/payment', { state: { data: reservationInfo } });
+        navigate('/dashboard/payment', { state: reservationInfo });
     };
 
 

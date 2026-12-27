@@ -6,8 +6,8 @@ import { AuthContext } from "../providers/AuthProvider";
 
 // const token = localStorage.getItem('access-token');
 const axiosSecure = axios.create({
-  baseURL: 'https://richter-restaurant-server.vercel.app',
-  // baseURL: 'http://localhost:5000',
+  // baseURL: 'https://richter-restaurant-server.vercel.app',
+  baseURL: 'http://localhost:5000',
 
 })
 const useAxiosSecure = () => {

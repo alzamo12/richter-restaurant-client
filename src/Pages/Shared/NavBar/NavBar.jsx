@@ -25,24 +25,11 @@ const NavBar = () => {
     })
 
 
-    // useEffect(() => {
-    //     if (user) {
-    //         fetch(`https://richter-restaurant-server.vercel.app/checkValid/${user?.email}`)
-    //             .then(res => res.json())
-    //             .then(data => {
-    //                 if (data) {
-    //                     setUserData(data)
-    //                 }
-    //             })
-    //     }
-    // }, [user])
-
-
     const handleLogout = () => {
         logOut()
             .then(() => { })
             .catch(error => {
-                // console.log(error)
+                console.log(error)
             })
     };
 

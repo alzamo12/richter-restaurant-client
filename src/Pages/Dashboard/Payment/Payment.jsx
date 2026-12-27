@@ -8,6 +8,7 @@ import { useLocation } from "react-router";
 const stripePromise = loadStripe(import.meta.env.VITE_Payment_Gateway_PK);
 const Payment = () => {
     const location = useLocation();
+    console.log(location.state)
     return (
         <div className="my-[15%]">
             <SectionTitle

@@ -22,6 +22,7 @@ import MyBookings from '../Pages/Dashboard/MyBookings/MyBookings';
 import AddReview from '../Pages/Dashboard/AddReview/AddReview';
 
 import PublicRoute from './PublicRoute';
+import ManageReservations from '../Pages/Dashboard/ManageReservations/ManageReservations';
 
 export const router = createBrowserRouter([
     {
@@ -49,6 +50,7 @@ export const router = createBrowserRouter([
             { path: 'users', element: <AdminRoute><AllUsers /></AdminRoute> },
             { path: 'addItems', element: <AdminRoute><AddItems /></AdminRoute> },
             { path: 'manageItems', element: <AdminRoute><ManageItems /></AdminRoute> },
+            { path: "manageReservations", element: <AdminRoute><ManageReservations /></AdminRoute> },
             {
                 path: 'update/:id',
                 loader: ({ params }) => fetch(`http://localhost:5000/menu/${params.id}`),
